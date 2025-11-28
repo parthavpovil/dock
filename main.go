@@ -9,7 +9,7 @@ func main() {
 
 	r.GET("/greet", func(ctx *gin.Context) {
 		ctx.JSON(200, gin.H{
-			"message": "hello world",
+			"message": "hello world s",
 		})
 	})
 
